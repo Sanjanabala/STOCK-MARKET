@@ -72,6 +72,4 @@ The pretrained model is intended for Apple (AAPL) and Tesla
 This project is developed for academic and educational purposes
 and is not intended for financial decision-making.
 
-## Team
 
-Market Forecasters
